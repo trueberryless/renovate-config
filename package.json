@@ -11,7 +11,7 @@
   "contributors": [
      "delucis"
   ],
-  "packageManager": "pnpm@11.18.0",
+  "packageManager": "pnpm@12.6.0",
   "devDependencies": {
      "renovate": "^44.2.2"
   }

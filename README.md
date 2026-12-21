@@ -15,4 +15,15 @@ To use it, create a Renovate configuration file in your repository, for example 
 
 [Learn more about Renovate config presets](https://docs.renovatebot.com/config-presets/)
 
-_Inspired by Chris Swithinbank's [renovate-config](https://github.com/delucis/renovate-config)._
+## Rules
+
+- Non-major updates automerge once checks pass, so they don't pile up.
+- `0.x` minors don't, because they can be breaking (e.g. Starlight).
+- Majors wait 14 days, everything else 3, so bad releases get caught first.
+- Renovate merges itself, since GitHub's auto-merge can merge before CI finishes.
+- Updates arrive weekly and grouped, to keep the noise down.
+- Node and pnpm are left to [template-files](https://github.com/trueberryless/template-files).
+
+## License
+
+[GPL-3.0-only](./LICENSE) on purpose, as this derives from [delucis/renovate-config](https://github.com/delucis/renovate-config).
