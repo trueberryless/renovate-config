@@ -1,19 +1,71 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["config:recommended", ":configMigration", ":disableDependencyDashboard", ":widenPeerDependencies", ":maintainLockFilesMonthly", "docker:pinDigests", "helpers:pinGitHubActionDigestsToSemver", "mergeConfidence:all-badges", "schedule:earlyMondays", "workarounds:all"],
+  "extends": [
+    "config:recommended",
+    ":configMigration",
+    ":disableDependencyDashboard",
+    ":widenPeerDependencies",
+    ":maintainLockFilesMonthly",
+    "docker:pinDigests",
+    "helpers:pinGitHubActionDigestsToSemver",
+    "mergeConfidence:all-badges",
+    "schedule:earlyMondays",
+    "workarounds:all"
+  ],
   "rangeStrategy": "bump",
   "ignorePaths": ["**/node_modules/**"],
-  "postUpdateOptions": ["pnpmDedupe"],
   "minimumReleaseAge": "3 days",
+  "postUpdateOptions": ["pnpmDedupe"],
   "platformAutomerge": false,
   "packageRules": [
-    { "groupName": "github-actions", "matchManagers": ["github-actions"] },
-    { "groupName": "npm-packages", "matchManagers": ["npm"], "matchDepTypes": ["dependencies", "devDependencies"] },
-    { "matchUpdateTypes": ["major"], "minimumReleaseAge": "14 days" },
-    { "description": "Merge green non-major updates without a human", "matchUpdateTypes": ["minor", "patch", "digest", "pin", "pinDigest", "lockFileMaintenance"], "automerge": true },
-    { "description": "0.x minors are breaking (e.g. Starlight): own group, reviewed by hand", "matchManagers": ["npm"], "matchCurrentVersion": "<1.0.0", "matchUpdateTypes": ["minor"], "groupName": "npm-packages (breaking 0.x)", "automerge": false },
-    { "description": "Toolchain (Node, pnpm) is owned by template-files, which re-enables these", "matchManagers": ["nodenv", "nvm"], "enabled": false },
-    { "matchPackageNames": ["pnpm"], "matchDepTypes": ["packageManager"], "enabled": false },
-    { "matchPackageNames": ["node"], "matchManagers": ["npm"], "matchDepTypes": ["engines"], "enabled": false }
+    {
+      "groupName": "github-actions",
+      "matchManagers": ["github-actions"]
+    },
+    {
+      "groupName": "npm-packages",
+      "matchManagers": ["npm"],
+      "matchDepTypes": ["dependencies", "devDependencies"]
+    },
+    {
+      "matchUpdateTypes": ["major"],
+      "minimumReleaseAge": "14 days"
+    },
+    {
+      "description": "Merge green non-major updates without a human",
+      "matchUpdateTypes": [
+        "minor",
+        "patch",
+        "digest",
+        "pin",
+        "pinDigest",
+        "lockFileMaintenance"
+      ],
+      "automerge": true
+    },
+    {
+      "description": "0.x minors are breaking (e.g. Starlight): own group, reviewed by hand",
+      "matchManagers": ["npm"],
+      "matchCurrentVersion": "<1.0.0",
+      "matchUpdateTypes": ["minor"],
+      "groupName": "npm-packages (breaking 0.x)",
+      "automerge": false
+    },
+    {
+      "description": "Toolchain (Node, pnpm) is owned by template-files, which re-enables these",
+      "matchManagers": ["nodenv", "nvm"],
+      "enabled": false
+    },
+    {
+      "matchPackageNames": ["pnpm"],
+      "matchDepTypes": ["packageManager"],
+      "enabled": false
+    },
+    {
+      "matchPackageNames": ["node"],
+      "matchManagers": ["npm"],
+      "matchDepTypes": ["engines"],
+      "enabled": false
+    }
   ]
 }
