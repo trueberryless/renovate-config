@@ -66,6 +66,11 @@
       "matchManagers": ["npm"],
       "matchDepTypes": ["engines"],
       "enabled": false
+    },
+    {
+      "description": "astro check fails on TypeScript 7+. Lift once Starlight ships Astro component types (withastro/starlight#4361) and repos check with @astrojs/ts-content-mapper on TypeScript 7.1+",
+      "matchPackageNames": ["typescript"],
+      "allowedVersions": "<7"
     }
   ]
 }

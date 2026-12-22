@@ -22,6 +22,7 @@ To use it, create a Renovate configuration file in your repository, for example 
 - Majors wait 14 days, everything else 3, so bad releases get caught first.
 - Renovate merges itself, since GitHub's auto-merge can merge before CI finishes.
 - Updates arrive weekly and grouped, to keep the noise down.
+- TypeScript stays below 7 while `astro check` doesn't support it.
 - Node and pnpm are left to [template-files](https://github.com/trueberryless/template-files).
 
 ## License
