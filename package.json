@@ -1,18 +1,24 @@
 {
   "name": "renovate-config",
-  "description": "Shared Renovate configuration files for my personal projects",
   "version": "1.0.0",
   "private": true,
+  "description": "Shared Renovate configuration files for my personal projects",
   "license": "GPL-3.0-only",
-  "scripts": {
-     "test": "renovate-config-validator --strict default.json .github/renovate.json"
-  },
   "author": "trueberryless <trueberryless@gmail.com> (https://felixs.dev)",
   "contributors": [
-     "delucis"
+    "delucis"
   ],
-  "packageManager": "pnpm@12.6.0",
+  "scripts": {
+    "test": "renovate-config-validator --strict default.json .github/renovate.json",
+    "version": "pnpm changeset version && pnpm i --no-frozen-lockfile"
+  },
   "devDependencies": {
-     "renovate": "^44.2.2"
-  }
+    "@changesets/changelog-github": "^2.0.1",
+    "@changesets/cli": "^3.2.0",
+    "@trivago/prettier-plugin-sort-imports": "7.0.0",
+    "prettier": "3.10.3",
+    "prettier-plugin-astro": "1.1.2",
+    "renovate": "^44.2.2"
+  },
+  "packageManager": "pnpm@12.6.0"
 }
