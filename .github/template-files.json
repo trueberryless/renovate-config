@@ -1,5 +1,5 @@
 {
-  "commit": "117794108f2052ab78468ec37b4f36baec5c91f5",
+  "commit": "ad54d108801643cbc3d01770d6ebd27d702b5e77",
   "files": {
     ".changeset/config.json": "sha256-z2AfSGzEuETQvQdGM0PiAQTgXrEdXjGAdCGq48sX6JI=",
     ".changeset/README.md": "sha256-vzPHnX4Ed9ytDguYyNNk22/beU1i72i2FT1h6GizvfA=",
@@ -12,6 +12,7 @@
     ".gitignore": "sha256-B0lSwCo4pZ4DXYaq3vIW8edShGNlZzhi3RY9rrc9yL4=",
     ".node-version": "sha256-xK3i5mBp6Z+68HP9ed8s4kMC5fWWVCO89e0E4QIvkdQ=",
     ".oxfmtrc.json": "sha256-H6XurqcwPQ8800NgssjxtuKNmiYIHbABPKebstyTGh8=",
+    "AGENTS.md": "sha256-7mwM4N2V2MbBjtF31x9nRLSHS2a1nP4Dxf29PGoVBp0=",
     "package.json": "sha256-j+5sdHT3Krwhwoou7IxIzOz2uV5DWVinCi9dWZbJj/k=",
     "pnpm-workspace.yaml": "sha256-yBVbZ0lCp5AlH3beGeuC4SYf/EVI8eR6QmoimxC+aGc="
   }
