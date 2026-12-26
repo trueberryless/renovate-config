@@ -5,7 +5,7 @@
     ":configMigration",
     ":disableDependencyDashboard",
     ":widenPeerDependencies",
-    ":maintainLockFilesMonthly",
+    ":maintainLockFilesWeekly",
     "docker:pinDigests",
     "helpers:pinGitHubActionDigestsToSemver",
     "mergeConfidence:all-badges",
