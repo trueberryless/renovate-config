@@ -17,6 +17,7 @@
   "minimumReleaseAge": "3 days",
   "postUpdateOptions": ["pnpmDedupe"],
   "platformAutomerge": false,
+  "gitIgnoredAuthors": ["114827586+autofix-ci[bot]@users.noreply.github.com"],
   "packageRules": [
     {
       "groupName": "github-actions",
