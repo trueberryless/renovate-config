@@ -5,7 +5,7 @@
     ":configMigration",
     ":disableDependencyDashboard",
     ":widenPeerDependencies",
-    ":maintainLockFilesMonthly",
+    ":maintainLockFilesWeekly",
     "docker:pinDigests",
     "helpers:pinGitHubActionDigestsToSemver",
     "mergeConfidence:all-badges",
@@ -41,6 +41,26 @@
         "pin",
         "pinDigest",
         "lockFileMaintenance"
+      ],
+      "automerge": true
+    },
+    {
+      "description": "Majors of tools that CI itself runs, so green checks prove that they work",
+      "groupName": "dev-tools",
+      "matchManagers": ["npm"],
+      "matchUpdateTypes": ["major"],
+      "matchPackageNames": [
+        "@axe-core/playwright",
+        "@playwright/test",
+        "@vitest/**",
+        "@vue/test-utils",
+        "happy-dom",
+        "knip",
+        "oxlint",
+        "stylelint",
+        "stylelint-**",
+        "vitest",
+        "vue-tsc"
       ],
       "automerge": true
     },
