@@ -3,7 +3,6 @@
   "extends": [
     "config:recommended",
     ":configMigration",
-    ":disableDependencyDashboard",
     ":widenPeerDependencies",
     "docker:pinDigests",
     "helpers:pinGitHubActionDigestsToSemver",
